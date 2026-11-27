@@ -1,60 +1,121 @@
-# Nepal Earthquake Analysis
+# Nepal Earthquake Analysis (1990–2025)
 
-An exploratory data analysis project on earthquake records in Nepal, accompanied by a Power BI dashboard.
+An exploratory data analysis and interactive Power BI dashboard project analyzing earthquake activity in Nepal and surrounding regions from 1990 to 2025.
 
-## Dataset
+The project uses Python for data cleaning, preprocessing and exploratory data analysis, followed by Power BI for interactive visualization of earthquake patterns and trends.
 
-The dataset was obtained from Kaggle:
+## Dashboard Preview
 
-[Nepal Earthquake Seismicity Dataset (1990–2026)](https://www.kaggle.com/datasets/amansinghnp/nepal-earthquake-seismicity-dataset-1990-2026)
+![Nepal Earthquake Analysis Dashboard](Images/dashboard-preview.png)
 
-The supplied CSV files contain earthquake records dated from **January 9, 1990 to December 7, 2025**.
+## Project Overview
 
-## Repository Structure
+This project explores earthquake records to understand patterns in earthquake frequency, magnitude, depth, severity and geographical distribution.
+
+The dataset contains **1,536 earthquake records**. Python was used to process and analyze the data, while Power BI was used to build an interactive dashboard presenting the key findings.
+
+## Tools & Technologies
+
+- **Python:** Data analysis and preprocessing
+- **Pandas:** Data manipulation and cleaning
+- **NumPy:** Numerical operations
+- **Matplotlib & Seaborn:** Exploratory data visualization
+- **Power BI:** Interactive dashboard development
+
+## Project Structure
 
 ```text
 Nepal-Earthquake-Analysis/
+│
 ├── data/
 │   ├── raw/
-│   │   └── nepal_earthquakes_1990_2025.csv
+│   │   └── nepal_earthquakes_1990_2026.csv
 │   └── processed/
 │       └── earthquake_analysis.csv
+│
 ├── notebooks/
 │   └── earthquake_analysis.ipynb
+│
 ├── dashboard/
 │   └── Nepal.pbix
+│
+├── Images/
+│   └── dashboard-preview.png
+│
 ├── README.md
 ├── requirements.txt
 └── .gitignore
 ```
 
-## Project Files
+## Analysis Performed
 
-- `data/raw/` — Original earthquake dataset.
-- `data/processed/` — Processed dataset used in the analysis.
-- `notebooks/` — Jupyter Notebook containing the Python analysis.
-- `dashboard/` — Power BI dashboard file.
+- Explored earthquake records using Python.
+- Processed date and time information.
+- Analyzed earthquake frequency across months and years.
+- Examined magnitude distribution and severity categories.
+- Investigated earthquake depth patterns.
+- Explored geographical distribution and city-level patterns.
+- Created visualizations to identify trends and patterns.
 
-## Tools and Libraries
+## Power BI Dashboard
 
-- Python
-- Pandas
-- NumPy
-- Matplotlib
-- Seaborn
-- Power BI
+The interactive dashboard presents the following insights:
 
-## Getting Started
+| Dashboard Component | Description |
+|---|---|
+| Total Earthquakes | Total number of recorded earthquakes |
+| Maximum Magnitude | Highest recorded earthquake magnitude |
+| Average Magnitude | Average earthquake magnitude |
+| Average Depth | Average earthquake depth in kilometres |
+| Geographical Map | Spatial distribution of earthquake records |
+| Monthly Analysis | Earthquake frequency across months |
+| Yearly Analysis | Year-wise earthquake trends |
+| Severity Distribution | Distribution across magnitude categories |
+| City Comparison | Average depth and magnitude by city |
 
-1. Clone or download this repository.
-2. Install the Python dependencies:
+## Dataset
 
-   ```bash
-   pip install -r requirements.txt
-   ```
+The project uses a Nepal earthquake dataset containing earthquake records and attributes such as date, time, location, magnitude and depth.
 
-3. Open `notebooks/earthquake_analysis.ipynb` in Jupyter Notebook or JupyterLab.
+Both raw and processed datasets are included in the `data/` directory.
 
-## Note
+## How to Run the Project
 
-The original notebook and project data are included as supplied. The notebook's file path may need to be adjusted to your local folder location before running it.
+**1. Clone the repository**
+
+```bash
+git clone https://github.com/StackTraceWizard/Nepal-Earthquake-Analysis.git
+```
+
+**2. Navigate to the project directory**
+
+```bash
+cd Nepal-Earthquake-Analysis
+```
+
+**3. Install the required libraries**
+
+```bash
+pip install -r requirements.txt
+```
+
+**4. Run the Jupyter Notebook**
+
+Open `notebooks/earthquake_analysis.ipynb` using Jupyter Notebook or JupyterLab.
+
+**5. Explore the dashboard**
+
+Open `dashboard/Nepal.pbix` using Microsoft Power BI Desktop.
+
+## Key Highlights
+
+- Analyzed 1,536 earthquake records.
+- Performed data preprocessing and exploratory analysis using Python.
+- Developed an interactive Power BI dashboard.
+- Visualized temporal, geographical and magnitude-related earthquake patterns.
+
+## Author
+
+**StackTraceWizard**
+
+GitHub: [StackTraceWizard](https://github.com/StackTraceWizard)
