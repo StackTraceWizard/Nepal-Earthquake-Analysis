@@ -16,7 +16,7 @@ The supplied CSV files contain earthquake records dated from **January 9, 1990 t
 Nepal-Earthquake-Analysis/
 ├── data/
 │   ├── raw/
-│   │   └── nepal_earthquakes_1990_2026.csv
+│   │   └── nepal_earthquakes_1990_2025.csv
 │   └── processed/
 │       └── earthquake_analysis.csv
 ├── notebooks/
