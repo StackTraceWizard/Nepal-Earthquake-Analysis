@@ -79,40 +79,18 @@ The project uses a Nepal earthquake dataset containing earthquake records and at
 
 Both raw and processed datasets are included in the `data/` directory.
 
-## How to Run the Project
-
-**1. Clone the repository**
-
-```bash
-git clone https://github.com/StackTraceWizard/Nepal-Earthquake-Analysis.git
-```
-
-**2. Navigate to the project directory**
-
-```bash
-cd Nepal-Earthquake-Analysis
-```
-
-**3. Install the required libraries**
-
-```bash
-pip install -r requirements.txt
-```
-
-**4. Run the Jupyter Notebook**
-
-Open `notebooks/earthquake_analysis.ipynb` using Jupyter Notebook or JupyterLab.
-
-**5. Explore the dashboard**
-
-Open `dashboard/Nepal.pbix` using Microsoft Power BI Desktop.
-
 ## Key Highlights
 
 - Analyzed 1,536 earthquake records.
 - Performed data preprocessing and exploratory analysis using Python.
 - Developed an interactive Power BI dashboard.
 - Visualized temporal, geographical and magnitude-related earthquake patterns.
+
+## Repository Purpose
+
+This repository is intended as a portfolio showcase of the project's data analysis, visualizations and dashboard.
+
+It allows visitors to explore the project files and review the analytical work. It is not intended as a clone-and-run project.
 
 ## Author
 
